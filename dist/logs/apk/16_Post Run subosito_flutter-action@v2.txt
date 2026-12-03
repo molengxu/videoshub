@@ -1,0 +1,24 @@
+﻿2026-12-03T02:20:23.2498056Z Post job cleanup.
+2026-12-03T02:20:23.2501966Z ##[start-action display=Cache pub dependencies;id=__081a58ac-9265-4165-a7f7-20174a558dd8.cache-pub]
+2026-12-03T02:20:23.5474354Z Post job cleanup.
+2026-12-03T02:20:23.7007610Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/videoshub/videoshub --files-from manifest.txt --use-compress-program zstdmt
+2026-12-03T02:20:25.5672744Z Sent 23527424 of 28303927 (83.1%), 22.4 MBs/sec
+2026-12-03T02:20:26.0480359Z Sent 28303927 of 28303927 (100.0%), 18.2 MBs/sec
+2026-12-03T02:20:26.3945624Z Cache saved with key: flutter-pub-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7-
+2026-12-03T02:20:26.4037851Z ##[end-action id=__081a58ac-9265-4165-a7f7-20174a558dd8.cache-pub;outcome=success;conclusion=success;duration_ms=3153]
+2026-12-03T02:20:26.4042021Z ##[start-action display=Cache Flutter;id=__081a58ac-9265-4165-a7f7-20174a558dd8.cache-flutter]
+2026-12-03T02:20:26.4103015Z Post job cleanup.
+2026-12-03T02:20:26.5640041Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/videoshub/videoshub --files-from manifest.txt --use-compress-program zstdmt
+2026-12-03T02:20:35.5321570Z Sent 0 of 1675613112 (0.0%), 0.0 MBs/sec
+2026-12-03T02:20:36.5325630Z Sent 335544320 of 1675613112 (20.0%), 159.9 MBs/sec
+2026-12-03T02:20:37.5367520Z Sent 536870912 of 1675613112 (32.0%), 170.6 MBs/sec
+2026-12-03T02:20:38.5371923Z Sent 872415232 of 1675613112 (52.1%), 207.9 MBs/sec
+2026-12-03T02:20:39.5364653Z Sent 1275068416 of 1675613112 (76.1%), 243.1 MBs/sec
+2026-12-03T02:20:40.5342682Z Sent 1409286144 of 1675613112 (84.1%), 223.9 MBs/sec
+2026-12-03T02:20:41.5340766Z Sent 1474286520 of 1675613112 (88.0%), 200.8 MBs/sec
+2026-12-03T02:20:42.5348122Z Sent 1541395384 of 1675613112 (92.0%), 183.7 MBs/sec
+2026-12-03T02:20:43.5355087Z Sent 1541395384 of 1675613112 (92.0%), 163.3 MBs/sec
+2026-12-03T02:20:44.5360002Z Sent 1608504248 of 1675613112 (96.0%), 153.3 MBs/sec
+2026-12-03T02:20:44.6296833Z Sent 1675613112 of 1675613112 (100.0%), 158.2 MBs/sec
+2026-12-03T02:20:45.0334969Z Cache saved with key: flutter-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7
+2026-12-03T02:20:45.0454896Z ##[end-action id=__081a58ac-9265-4165-a7f7-20174a558dd8.cache-flutter;outcome=success;conclusion=success;duration_ms=18641]

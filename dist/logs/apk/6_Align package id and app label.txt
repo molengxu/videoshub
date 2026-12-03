@@ -1,0 +1,17 @@
+﻿2026-12-03T02:16:26.9101417Z ##[group]Run for f in android/app/build.gradle.kts android/app/build.gradle; do
+2026-12-03T02:16:26.9102031Z [36;1mfor f in android/app/build.gradle.kts android/app/build.gradle; do[0m
+2026-12-03T02:16:26.9102424Z [36;1m  if [ -f "$f" ]; then[0m
+2026-12-03T02:16:26.9102838Z [36;1m    sed -i 's/com\.emberpulse\.videos_hub_flutter/com.emberpulse.voidstrider/g' "$f"[0m
+2026-12-03T02:16:26.9103267Z [36;1m  fi[0m
+2026-12-03T02:16:26.9103454Z [36;1mdone[0m
+2026-12-03T02:16:26.9103897Z [36;1msed -i 's/android:label="videos_hub_flutter"/android:label="萝莉岛"/' android/app/src/main/AndroidManifest.xml[0m
+2026-12-03T02:16:26.9104586Z [36;1mgrep -n "applicationId\|namespace" android/app/build.gradle.kts || true[0m
+2026-12-03T02:16:26.9137420Z shell: /usr/bin/bash -e {0}
+2026-12-03T02:16:26.9137672Z env:
+2026-12-03T02:16:26.9137987Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:26.9138528Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:26.9139034Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
+2026-12-03T02:16:26.9139422Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-03T02:16:26.9139673Z ##[endgroup]
+2026-12-03T02:16:26.9237131Z 8:    namespace = "com.emberpulse.voidstrider"
+2026-12-03T02:16:26.9237609Z 19:        applicationId = "com.emberpulse.voidstrider"

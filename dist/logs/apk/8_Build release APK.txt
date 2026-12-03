@@ -1,0 +1,108 @@
+﻿2026-12-03T02:16:27.7338841Z ##[group]Run flutter build apk --release \
+2026-12-03T02:16:27.7339246Z [36;1mflutter build apk --release \[0m
+2026-12-03T02:16:27.7339648Z [36;1m  --dart-define=API_BASE_URL=https://api.example.com[0m
+2026-12-03T02:16:27.7372065Z shell: /usr/bin/bash -e {0}
+2026-12-03T02:16:27.7372317Z env:
+2026-12-03T02:16:27.7372629Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:27.7373135Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:27.7373632Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
+2026-12-03T02:16:27.7374013Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-03T02:16:27.7374269Z ##[endgroup]
+2026-12-03T02:18:07.8416004Z Running Gradle task 'assembleRelease'...                        
+2026-12-03T02:18:07.8419147Z Loading package information...                                                  
+2026-12-03T02:18:07.9387788Z Loading local repository...                                                     
+2026-12-03T02:18:07.9393723Z [                                       ] 3% Loading local repository...        
+2026-12-03T02:18:08.3399272Z [                                       ] 3% Fetch remote repository...         
+2026-12-03T02:18:08.8377546Z [=                                      ] 3% Fetch remote repository...         
+2026-12-03T02:18:09.0367467Z [=                                      ] 4% Fetch remote repository...         
+2026-12-03T02:18:09.1361473Z [=                                      ] 5% Fetch remote repository...         
+2026-12-03T02:18:09.1362758Z [==                                     ] 5% Fetch remote repository...         
+2026-12-03T02:18:09.2361699Z [==                                     ] 6% Fetch remote repository...         
+2026-12-03T02:18:09.4361760Z [==                                     ] 7% Fetch remote repository...         
+2026-12-03T02:18:09.4365246Z [==                                     ] 7% Computing updates...               
+2026-12-03T02:18:09.4365869Z [===                                    ] 8% Computing updates...               
+2026-12-03T02:18:09.4366623Z [===                                    ] 10% Computing updates...              
+2026-12-03T02:18:09.5366938Z [===                                    ] 10% Installing NDK (Side by side) 28.2
+2026-12-03T02:18:09.7362426Z [===                                    ] 10% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:09.9362548Z [====                                   ] 10% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:10.3360590Z [====                                   ] 11% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:10.6359593Z [====                                   ] 12% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:10.9359629Z [=====                                  ] 13% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.2361386Z [=====                                  ] 14% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.2362750Z [=====                                  ] 15% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.3363546Z [======                                 ] 15% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.3365845Z [======                                 ] 16% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.5360680Z [======                                 ] 17% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.6361519Z [=======                                ] 18% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.7360088Z [=======                                ] 19% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.8360374Z [=======                                ] 20% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.8361362Z [========                               ] 20% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:11.9360234Z [========                               ] 21% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:12.0359922Z [========                               ] 22% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:13.6359796Z [=========                              ] 23% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:15.7359920Z [=========                              ] 24% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.0365874Z [=========                              ] 25% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.0369054Z [==========                             ] 25% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.1362370Z [==========                             ] 26% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.2359552Z [==========                             ] 27% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.5361491Z [===========                            ] 28% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:16.6361313Z [===========                            ] 29% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:17.5360477Z [===========                            ] 30% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:18.2363439Z [============                           ] 30% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:18.2365759Z [============                           ] 31% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:18.3364040Z [============                           ] 32% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:18.3365441Z [============                           ] 33% Downloading android-ndk-r28c-linux
+2026-12-03T02:18:18.7362825Z [============                           ] 33% Unzipping...                      
+2026-12-03T02:18:18.7397132Z [============                           ] 33% Unzipping... android-ndk-r28c/    
+2026-12-03T02:18:18.7408101Z [============                           ] 33% Unzipping... android-ndk-r28c/READ
+2026-12-03T02:18:18.7409041Z [=============                          ] 33% Unzipping... android-ndk-r28c/READ
+2026-12-03T02:18:18.7409894Z [=============                          ] 33% Unzipping... android-ndk-r28c/meta
+2026-12-03T02:18:18.8375894Z [=============                          ] 33% Unzipping... android-ndk-r28c/shad
+2026-12-03T02:18:18.8407321Z [=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+2026-12-03T02:18:18.8408255Z [=============                          ] 33% Unzipping... android-ndk-r28c/wrap
+2026-12-03T02:18:18.8409049Z [=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+2026-12-03T02:18:19.2360586Z [=============                          ] 33% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:19.7359850Z [=============                          ] 34% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:19.9360563Z [=============                          ] 35% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:20.1361004Z [==============                         ] 35% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:20.5360415Z [==============                         ] 36% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:21.1360913Z [==============                         ] 37% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:21.4360251Z [===============                        ] 38% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:21.8361006Z [===============                        ] 39% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:22.0359560Z [===============                        ] 40% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:22.3359955Z [================                       ] 40% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:22.8360254Z [================                       ] 41% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:23.2360828Z [================                       ] 42% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:24.0361385Z [=================                      ] 43% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:24.6360106Z [=================                      ] 44% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:24.8360401Z [=================                      ] 45% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:25.5361929Z [==================                     ] 45% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:26.0360814Z [==================                     ] 46% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:26.4360253Z [==================                     ] 47% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:26.8360010Z [===================                    ] 48% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:27.3360175Z [===================                    ] 49% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:27.4360239Z [===================                    ] 50% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:27.6360628Z [====================                   ] 50% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:28.1360690Z [====================                   ] 51% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:28.5360569Z [====================                   ] 52% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:28.9360259Z [=====================                  ] 53% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:29.1365188Z [=====================                  ] 54% Unzipping... android-ndk-r28c/tool
+2026-12-03T02:18:29.1366051Z [=====================                  ] 54% Unzipping... android-ndk-r28c/buil
+2026-12-03T02:18:29.4360719Z [=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+2026-12-03T02:18:29.4361822Z [=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+2026-12-03T02:18:29.4362731Z [=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+2026-12-03T02:18:29.4363693Z [=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+2026-12-03T02:18:29.4364575Z [=====================                  ] 54% Unzipping... android-ndk-r28c/pyth
+2026-12-03T02:18:29.4365515Z [=====================                  ] 54% Unzipping... android-ndk-r28c/preb
+2026-12-03T02:18:29.4366951Z [=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+2026-12-03T02:18:29.4368085Z [=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+2026-12-03T02:18:29.5360321Z [=====================                  ] 54% Unzipping... android-ndk-r28c/simp
+2026-12-03T02:18:29.6360189Z [=====================                  ] 55% Unzipping... android-ndk-r28c/simp
+2026-12-03T02:18:29.8360551Z [=====================                  ] 55% Unzipping... android-ndk-r28c/CHAN
+2026-12-03T02:18:29.8363192Z [=======================================] 100% Unzipping... android-ndk-r28c/CHA
+2026-12-03T02:18:30.3371296Z 
+2026-12-03T02:19:21.2375433Z Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+2026-12-03T02:19:21.2408237Z Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 3340 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+2026-12-03T02:19:42.4457790Z Caught exception: Already watching path: /home/runner/work/videoshub/videoshub/android
+2026-12-03T02:20:19.5624101Z Running Gradle task 'assembleRelease'...                          231.4s
+2026-12-03T02:20:20.0048294Z ✓ Built build/app/outputs/flutter-apk/app-release.apk (51.3MB)

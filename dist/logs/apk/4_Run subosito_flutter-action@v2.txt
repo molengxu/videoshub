@@ -1,0 +1,108 @@
+﻿2026-12-03T02:15:36.2384403Z ##[group]Run subosito/flutter-action@v2
+2026-12-03T02:15:36.2385373Z with:
+2026-12-03T02:15:36.2386155Z   channel: stable
+2026-12-03T02:15:36.2387198Z   cache: true
+2026-12-03T02:15:36.2387971Z   architecture: X64
+2026-12-03T02:15:36.2388768Z   pub-cache-path: default
+2026-12-03T02:15:36.2389573Z   dry-run: false
+2026-12-03T02:15:36.2390437Z   git-source: https://github.com/flutter/flutter.git
+2026-12-03T02:15:36.2391356Z env:
+2026-12-03T02:15:36.2392260Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2393440Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2394456Z ##[endgroup]
+2026-12-03T02:15:36.2465728Z ##[start-action display=Make yq tool available on Windows runners;id=__subosito_flutter-action.__run]
+2026-12-03T02:15:36.2483901Z ##[end-action id=__subosito_flutter-action.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-03T02:15:36.2489166Z ##[start-action display=Make setup script executable;id=__subosito_flutter-action.__run_2]
+2026-12-03T02:15:36.2542424Z ##[group]Run chmod +x "$GITHUB_ACTION_PATH/setup.sh"
+2026-12-03T02:15:36.2543529Z [36;1mchmod +x "$GITHUB_ACTION_PATH/setup.sh"[0m
+2026-12-03T02:15:36.2585228Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-03T02:15:36.2586211Z env:
+2026-12-03T02:15:36.2587284Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2588479Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2589572Z ##[endgroup]
+2026-12-03T02:15:36.2727268Z ##[end-action id=__subosito_flutter-action.__run_2;outcome=success;conclusion=success;duration_ms=23]
+2026-12-03T02:15:36.2733406Z ##[start-action display=Set action inputs;id=__subosito_flutter-action.flutter-action]
+2026-12-03T02:15:36.2791079Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh -p \
+2026-12-03T02:15:36.2792079Z [36;1m$GITHUB_ACTION_PATH/setup.sh -p \[0m
+2026-12-03T02:15:36.2792967Z [36;1m  -n '' \[0m
+2026-12-03T02:15:36.2793751Z [36;1m  -f '' \[0m
+2026-12-03T02:15:36.2794691Z [36;1m  -a 'X64' \[0m
+2026-12-03T02:15:36.2795457Z [36;1m  -k '' \[0m
+2026-12-03T02:15:36.2796208Z [36;1m  -c '' \[0m
+2026-12-03T02:15:36.2797176Z [36;1m  -l '' \[0m
+2026-12-03T02:15:36.2797939Z [36;1m  -d 'default' \[0m
+2026-12-03T02:15:36.2798839Z [36;1m  -g 'https://github.com/flutter/flutter.git' \[0m
+2026-12-03T02:15:36.2799741Z [36;1m  stable[0m
+2026-12-03T02:15:36.2835119Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-03T02:15:36.2836051Z env:
+2026-12-03T02:15:36.2837156Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2838308Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.2839292Z ##[endgroup]
+2026-12-03T02:15:36.5780716Z ##[end-action id=__subosito_flutter-action.flutter-action;outcome=success;conclusion=success;duration_ms=304]
+2026-12-03T02:15:36.5789096Z ##[start-action display=Cache Flutter;id=__subosito_flutter-action.cache-flutter]
+2026-12-03T02:15:36.5879803Z ##[group]Run actions/cache@v5
+2026-12-03T02:15:36.5880672Z with:
+2026-12-03T02:15:36.5881531Z   path: /opt/hostedtoolcache/flutter/stable-3.50.1-x64
+2026-12-03T02:15:36.5882685Z   key: flutter-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7
+2026-12-03T02:15:36.5883797Z   enableCrossOsArchive: false
+2026-12-03T02:15:36.5884665Z   fail-on-cache-miss: false
+2026-12-03T02:15:36.5885507Z   lookup-only: false
+2026-12-03T02:15:36.5886473Z   save-always: false
+2026-12-03T02:15:36.5887276Z env:
+2026-12-03T02:15:36.5888195Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.5889402Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:36.5890436Z ##[endgroup]
+2026-12-03T02:15:36.9854324Z Cache not found for input keys: flutter-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7
+2026-12-03T02:15:36.9949033Z ##[end-action id=__subosito_flutter-action.cache-flutter;outcome=success;conclusion=success;duration_ms=415]
+2026-12-03T02:15:36.9955066Z ##[start-action display=Cache pub dependencies;id=__subosito_flutter-action.cache-pub]
+2026-12-03T02:15:37.1144008Z ##[group]Run actions/cache@v5
+2026-12-03T02:15:37.1144865Z with:
+2026-12-03T02:15:37.1145631Z   path: /home/runner/.pub-cache
+2026-12-03T02:15:37.1146949Z   key: flutter-pub-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7-
+2026-12-03T02:15:37.1148048Z   enableCrossOsArchive: false
+2026-12-03T02:15:37.1148871Z   fail-on-cache-miss: false
+2026-12-03T02:15:37.1149651Z   lookup-only: false
+2026-12-03T02:15:37.1150400Z   save-always: false
+2026-12-03T02:15:37.1151125Z env:
+2026-12-03T02:15:37.1151991Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:37.1153121Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:37.1154080Z ##[endgroup]
+2026-12-03T02:15:37.5149752Z Cache not found for input keys: flutter-pub-linux-stable-3.50.1-x64-ae9b586f34a8443573f82ef57c3bf914a908cbf7-
+2026-12-03T02:15:37.5245826Z ##[end-action id=__subosito_flutter-action.cache-pub;outcome=success;conclusion=success;duration_ms=528]
+2026-12-03T02:15:37.5249151Z ##[start-action display=Run setup script;id=__subosito_flutter-action.__run_3]
+2026-12-03T02:15:37.5286247Z ##[group]Run $GITHUB_ACTION_PATH/setup.sh \
+2026-12-03T02:15:37.5286888Z [36;1m$GITHUB_ACTION_PATH/setup.sh \[0m
+2026-12-03T02:15:37.5287172Z [36;1m  -n '3.50.1' \[0m
+2026-12-03T02:15:37.5287400Z [36;1m  -a 'x64' \[0m
+2026-12-03T02:15:37.5287702Z [36;1m  -c '/opt/hostedtoolcache/flutter/stable-3.50.1-x64' \[0m
+2026-12-03T02:15:37.5288069Z [36;1m  -d '/home/runner/.pub-cache' \[0m
+2026-12-03T02:15:37.5288342Z [36;1m  stable[0m
+2026-12-03T02:15:37.5322319Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-03T02:15:37.5322681Z env:
+2026-12-03T02:15:37.5322994Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:37.5323518Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:15:37.5324063Z ##[endgroup]
+2026-12-03T02:15:37.8176946Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-03T02:15:37.8178663Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-03T02:15:37.8181396Z 
+2026-12-03T02:15:38.8166478Z   0      0   0      0   0      0      0      0                              0
+2026-12-03T02:15:39.8165162Z   7  1.41G   7 107.7M   0      0 107.8M      0   00:13           00:13 107.7M
+2026-12-03T02:15:40.8157183Z  12  1.41G  12 187.9M   0      0 94.04M      0   00:15   00:01   00:14 94.04M
+2026-12-03T02:15:41.8147092Z  20  1.41G  20 294.2M   0      0 98.12M      0   00:14   00:02   00:12 98.09M
+2026-12-03T02:15:42.8154606Z  26  1.41G  26 384.3M   0      0 96.15M      0   00:15   00:03   00:12 96.13M
+2026-12-03T02:15:43.8147001Z  32  1.41G  32 476.6M   0      0 95.37M      0   00:15   00:04   00:11 95.37M
+2026-12-03T02:15:44.8148560Z  37  1.41G  37 536.1M   0      0 89.40M      0   00:16   00:05   00:11 85.69M
+2026-12-03T02:15:45.8172750Z  41  1.41G  41 605.0M   0      0 86.46M      0   00:16   00:06   00:10 83.42M
+2026-12-03T02:15:46.8173088Z  46  1.41G  46 672.7M   0      0 84.09M      0   00:17   00:07   00:10 75.69M
+2026-12-03T02:15:47.8164117Z  50  1.41G  50 730.5M   0      0 81.16M      0   00:17   00:08   00:09 69.20M
+2026-12-03T02:15:48.8156240Z  55  1.41G  55 799.3M   0      0 79.94M      0   00:18   00:09   00:09 64.51M
+2026-12-03T02:15:49.8148703Z  58  1.41G  58 846.9M   0      0 77.00M      0   00:18   00:10   00:08 62.14M
+2026-12-03T02:15:50.8139659Z  62  1.41G  62 906.9M   0      0 75.59M      0   00:19   00:11   00:08 60.38M
+2026-12-03T02:15:51.8129719Z  71  1.41G  71  1.00G   0      0 79.40M      0   00:18   00:12   00:06 71.88M
+2026-12-03T02:15:52.8122506Z  81  1.41G  81  1.15G   0      0 84.54M      0   00:17   00:13   00:04 90.62M
+2026-12-03T02:15:53.8114759Z  92  1.41G  92  1.30G   0      0 89.41M      0   00:16   00:14   00:02 108.3M
+2026-12-03T02:15:53.8985806Z  99  1.41G  99  1.40G   0      0 89.85M      0   00:16   00:15   00:01 118.1M
+2026-12-03T02:15:53.8986754Z 100  1.41G 100  1.41G   0      0 90.04M      0   00:16   00:16         118.1M
+2026-12-03T02:15:53.8987587Z 100  1.41G 100  1.41G   0      0 90.04M      0   00:16   00:16         118.1M
+2026-12-03T02:15:53.8988339Z 100  1.41G 100  1.41G   0      0 90.04M      0   00:16   00:16         118.1M
+2026-12-03T02:16:21.4953217Z ##[end-action id=__subosito_flutter-action.__run_3;outcome=success;conclusion=success;duration_ms=43970]

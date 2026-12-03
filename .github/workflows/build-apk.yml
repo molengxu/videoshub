@@ -27,15 +27,22 @@ jobs:
           flutter create --org com.emberpulse --project-name videos_hub_flutter --platforms=android /tmp/scaffold
           cp -r /tmp/scaffold/android ./android
 
+      # 关键：只改安装包名 applicationId，绝对不要动 namespace。
+      # namespace 决定 Manifest 里 ".MainActivity" 解析成哪个类；若 namespace 与
+      # kotlin 源码实际包名不一致，MainActivity 会被 R8 当无用代码删掉 -> 启动即闪退。
       - name: Align package id and app label
         run: |
           for f in android/app/build.gradle.kts android/app/build.gradle; do
             if [ -f "$f" ]; then
-              sed -i 's/com\.emberpulse\.videos_hub_flutter/com.emberpulse.voidstrider/g' "$f"
+              sed -i 's/applicationId = "com\.emberpulse\.videos_hub_flutter"/applicationId = "com.emberpulse.voidstrider"/' "$f"
+              sed -i 's/applicationId "com\.emberpulse\.videos_hub_flutter"/applicationId "com.emberpulse.voidstrider"/' "$f"
             fi
           done
           sed -i 's/android:label="videos_hub_flutter"/android:label="萝莉岛"/' android/app/src/main/AndroidManifest.xml
+          echo "--- gradle 里的 applicationId / namespace ---"
           grep -n "applicationId\|namespace" android/app/build.gradle.kts || true
+          echo "--- MainActivity 实际包名（必须与 namespace 一致）---"
+          find android/app/src/main -name 'MainActivity.*' -exec grep -Hn '^package' {} \;
 
       - name: Pub get
         run: flutter pub get
@@ -44,6 +51,19 @@ jobs:
         run: |
           flutter build apk --release \
             --dart-define=API_BASE_URL=${{ vars.API_BASE_URL || 'https://api.example.com' }}
+
+      # 出包前自检：dex 里必须有启动 Activity，否则装上去必闪退
+      - name: Verify launcher activity in dex
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          rm -rf /tmp/dexchk && mkdir -p /tmp/dexchk
+          unzip -o "$APK" 'classes*.dex' -d /tmp/dexchk > /dev/null
+          if strings /tmp/dexchk/*.dex | grep -q 'MainActivity'; then
+            echo "OK: launcher activity present in dex"
+          else
+            echo "FAIL: launcher activity missing in dex (app would crash on launch)"
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,26 @@
+﻿2026-12-03T02:16:21.5015455Z ##[group]Run flutter create --org com.emberpulse --project-name videos_hub_flutter --platforms=android /tmp/scaffold
+2026-12-03T02:16:21.5016601Z [36;1mflutter create --org com.emberpulse --project-name videos_hub_flutter --platforms=android /tmp/scaffold[0m
+2026-12-03T02:16:21.5017168Z [36;1mcp -r /tmp/scaffold/android ./android[0m
+2026-12-03T02:16:21.5050834Z shell: /usr/bin/bash -e {0}
+2026-12-03T02:16:21.5051091Z env:
+2026-12-03T02:16:21.5051439Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:21.5051965Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:21.5052456Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
+2026-12-03T02:16:21.5052836Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-03T02:16:21.5053085Z ##[endgroup]
+2026-12-03T02:16:25.1511474Z Creating project ../../../../../tmp/scaffold...
+2026-12-03T02:16:26.6839821Z Got dependencies in `../../../../../tmp/scaffold`.
+2026-12-03T02:16:26.7761752Z Wrote 35 files.
+2026-12-03T02:16:26.7762081Z 
+2026-12-03T02:16:26.7762237Z All done!
+2026-12-03T02:16:26.7768189Z You can find general documentation for Flutter at: https://docs.flutter.dev/
+2026-12-03T02:16:26.7768771Z Detailed API documentation is available at: https://api.flutter.dev/
+2026-12-03T02:16:26.7769653Z If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+2026-12-03T02:16:26.7770168Z 
+2026-12-03T02:16:26.7770877Z In order to run your application, type:
+2026-12-03T02:16:26.7771275Z 
+2026-12-03T02:16:26.7771599Z   $ cd ../../../../../tmp/scaffold
+2026-12-03T02:16:26.7772106Z   $ flutter run
+2026-12-03T02:16:26.7772428Z 
+2026-12-03T02:16:26.7774746Z Your application code is in ../../../../../tmp/scaffold/lib/main.dart.
+2026-12-03T02:16:26.7775429Z 

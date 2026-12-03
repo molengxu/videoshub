@@ -1,0 +1,59 @@
+﻿2026-12-03T02:16:26.9267800Z ##[group]Run flutter pub get
+2026-12-03T02:16:26.9268101Z [36;1mflutter pub get[0m
+2026-12-03T02:16:26.9298239Z shell: /usr/bin/bash -e {0}
+2026-12-03T02:16:26.9298490Z env:
+2026-12-03T02:16:26.9298802Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:26.9299316Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-03T02:16:26.9299784Z   FLUTTER_ROOT: /opt/hostedtoolcache/flutter/stable-3.50.1-x64/flutter
+2026-12-03T02:16:26.9300152Z   PUB_CACHE: /home/runner/.pub-cache
+2026-12-03T02:16:26.9300404Z ##[endgroup]
+2026-12-03T02:16:27.1151988Z Resolving dependencies...
+2026-12-03T02:16:27.2894882Z Downloading packages...
+2026-12-03T02:16:27.5660926Z + async 2.13.1
+2026-12-03T02:16:27.5661420Z + boolean_selector 2.1.2
+2026-12-03T02:16:27.5661838Z + characters 1.4.1
+2026-12-03T02:16:27.5662204Z + clock 1.1.3
+2026-12-03T02:16:27.5662509Z + collection 1.19.1
+2026-12-03T02:16:27.5662920Z + cupertino_icons 1.0.9 (2.0.0 available)
+2026-12-03T02:16:27.5663445Z + dio 5.11.1
+2026-12-03T02:16:27.5663763Z + dio_web_adapter 2.2.2
+2026-12-03T02:16:27.5664127Z + fake_async 1.3.3
+2026-12-03T02:16:27.5664477Z + flutter 0.0.0 from sdk flutter
+2026-12-03T02:16:27.5664894Z + flutter_lints 4.0.0 (6.0.0 available)
+2026-12-03T02:16:27.5665462Z + flutter_test 0.0.0 from sdk flutter
+2026-12-03T02:16:27.5666092Z + flutter_web_plugins 0.0.0 from sdk flutter
+2026-12-03T02:16:27.5666883Z + http_parser 4.1.2
+2026-12-03T02:16:27.5667351Z + leak_tracker 11.0.2
+2026-12-03T02:16:27.5667920Z + leak_tracker_flutter_testing 3.0.10
+2026-12-03T02:16:27.5668551Z + leak_tracker_testing 3.0.2
+2026-12-03T02:16:27.5669136Z + lints 4.0.0 (6.1.0 available)
+2026-12-03T02:16:27.5669775Z + listen 1.0.1
+2026-12-03T02:16:27.5670202Z + matcher 0.12.20
+2026-12-03T02:16:27.5670784Z + material_color_utilities 0.13.0 (0.13.1 available)
+2026-12-03T02:16:27.5671319Z + meta 1.19.0
+2026-12-03T02:16:27.5671631Z + mime 2.1.0
+2026-12-03T02:16:27.5671951Z + path 1.9.1
+2026-12-03T02:16:27.5672311Z + plugin_platform_interface 2.1.8
+2026-12-03T02:16:27.5672783Z + sky_engine 0.0.0 from sdk flutter
+2026-12-03T02:16:27.5673217Z + source_span 1.10.2
+2026-12-03T02:16:27.5673592Z + stack_trace 1.12.2
+2026-12-03T02:16:27.5673970Z + stream_channel 2.1.4
+2026-12-03T02:16:27.5674647Z + string_scanner 1.4.1
+2026-12-03T02:16:27.5675015Z + term_glyph 1.2.2
+2026-12-03T02:16:27.5675385Z + test_api 0.7.14 (0.7.15 available)
+2026-12-03T02:16:27.5675811Z + typed_data 1.4.0
+2026-12-03T02:16:27.5676168Z + url_launcher 6.3.3
+2026-12-03T02:16:27.5676795Z + url_launcher_android 6.3.35
+2026-12-03T02:16:27.5677224Z + url_launcher_ios 6.4.2
+2026-12-03T02:16:27.5677632Z + url_launcher_linux 3.2.3
+2026-12-03T02:16:27.5678042Z + url_launcher_macos 3.2.6
+2026-12-03T02:16:27.5678461Z + url_launcher_platform_interface 2.3.2
+2026-12-03T02:16:27.5678918Z + url_launcher_web 2.4.3
+2026-12-03T02:16:27.5679291Z + url_launcher_windows 3.1.6
+2026-12-03T02:16:27.5679643Z + vector_math 2.4.4
+2026-12-03T02:16:27.5679848Z + vm_service 15.4.0
+2026-12-03T02:16:27.5680059Z + web 1.1.2
+2026-12-03T02:16:27.5680299Z Changed 44 dependencies!
+2026-12-03T02:16:27.5680653Z 5 packages have newer versions incompatible with dependency constraints.
+2026-12-03T02:16:27.5681073Z Try `flutter pub outdated` for more information.
+2026-12-03T02:16:27.6635351Z Upgrading analysis_options.yaml to exclude build and platform directories.

@@ -1,0 +1,38 @@
+﻿2026-12-03T02:15:32.9678756Z Current runner version: '2.338.2'
+2026-12-03T02:15:32.9712460Z ##[group]Runner Image Provisioner
+2026-12-03T02:15:32.9713643Z Hosted Compute Agent
+2026-12-03T02:15:32.9714681Z Version: 20261111.635
+2026-12-03T02:15:32.9715770Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-03T02:15:32.9717157Z Build Date: 2026-11-11T01:49:01Z
+2026-12-03T02:15:32.9718355Z Worker ID: {03a6519a-cc78-4197-a470-e29dc80fbb76}
+2026-12-03T02:15:32.9719511Z Region: westus
+2026-12-03T02:15:32.9720489Z Cloud: Azure
+2026-12-03T02:15:32.9721421Z ##[endgroup]
+2026-12-03T02:15:32.9723857Z ##[group]Operating System
+2026-12-03T02:15:32.9724981Z Ubuntu
+2026-12-03T02:15:32.9725816Z 26.04.1
+2026-12-03T02:15:32.9726812Z LTS
+2026-12-03T02:15:32.9727943Z ##[endgroup]
+2026-12-03T02:15:32.9728559Z ##[group]Runner Image
+2026-12-03T02:15:32.9729799Z Image: ubuntu-26.04
+2026-12-03T02:15:32.9730809Z Version: 20261129.15.1
+2026-12-03T02:15:32.9732650Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-03T02:15:32.9735592Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-03T02:15:32.9737532Z ##[endgroup]
+2026-12-03T02:15:32.9739490Z ##[group]GITHUB_TOKEN Permissions
+2026-12-03T02:15:32.9742454Z Contents: read
+2026-12-03T02:15:32.9743429Z Metadata: read
+2026-12-03T02:15:32.9744294Z Packages: read
+2026-12-03T02:15:32.9744989Z ##[endgroup]
+2026-12-03T02:15:32.9748598Z Secret source: Actions
+2026-12-03T02:15:32.9750279Z Cache mode: write
+2026-12-03T02:15:32.9751630Z Prepare workflow directory
+2026-12-03T02:15:33.0195633Z Prepare all required actions
+2026-12-03T02:15:33.0288744Z Getting action download info
+2026-12-03T02:15:33.5219280Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-03T02:15:33.6129339Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-12-03T02:15:34.0371813Z Download action repository 'subosito/flutter-action@v2' (SHA:1a449444c387b1966244ae4d4f8c696479add0b2)
+2026-12-03T02:15:34.2975316Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-03T02:15:34.5088005Z Getting action download info
+2026-12-03T02:15:34.7135402Z Download action repository 'actions/cache@v5' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-03T02:15:34.8603016Z Complete job name: apk
